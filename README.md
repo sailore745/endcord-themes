@@ -10,11 +10,11 @@ A collection of custom themes created by **connor.241** for **Endcord Mobile** (
 A rich dark espresso and burnished golden theme with warm champagne text and custom voice/video icon accents.
 
 * **Color Palette:**
-  * [#1a1510] `#1a1510` — Deep Espresso (Primary Background)
-  * [#241d15] `#241d15` — Roasted Cocoa (Secondary Background)
-  * [#d4af37] `#d4af37` — Burnished Gold (Primary Accent)
-  * [#f4c430] `#f4c430` — Champagne Gold (Highlights & Links)
-  * [#f2e6cf] `#f2e6cf` — Warm Cream (Primary Text)
+  * — Deep Espresso (Primary Background)
+  * — Roasted Cocoa (Secondary Background)
+  * — Burnished Gold (Primary Accent)
+  * — Champagne Gold (Highlights & Links)
+  * — Warm Cream (Primary Text)
 
 * **Direct Theme URL (Copy & Paste into Endcord):**
   ```text
@@ -23,7 +23,24 @@ A rich dark espresso and burnished golden theme with warm champagne text and cus
 
 ---
 
-##  How to Install
+### 2. Abyssal Cyan
+Deep midnight navy paired with electric cobalt, glowing glacial cyan accents, and frost-white text.
+
+* **Color Palette:**
+  * — Abyssal Navy (Primary Background)
+  * — Midnight Slate (Secondary Background)
+  * — Electric Cobalt (Borders & Muted Icons)
+  * — Glacial Cyan (Highlights & Links)
+  * — Frost White (Primary Text)
+
+* **Direct Theme URL (Copy & Paste into Endcord):**
+  ```text
+  https://raw.githubusercontent.com/sailore745/endcord-themes/refs/heads/main/themes/Abyssal-cyan.json
+  ```
+
+---
+
+## 📲 How to Install
 
 1. Copy the **Direct Theme URL** for the theme you want above.
 2. Open **Endcord Mobile** and go to **Settings** (bottom-right avatar → top-right gear icon).
@@ -36,6 +53,6 @@ A rich dark espresso and burnished golden theme with warm champagne text and cus
 
 ---
 
-##  Credits & Author
+## 🛠️ Credits & Author
 * **Author:** `connor.241`
 * **Icon Pack:** `rosiecord-plumpy`
