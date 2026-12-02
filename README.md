@@ -6,7 +6,7 @@ A collection of custom themes created by **connor.241** for **Endcord Mobile** (
 
 ##  Themes
 
-### 1. Darkish Golden v1
+### 1. Darkish Golden
 A rich dark espresso and burnished golden theme with warm champagne text and custom voice/video icon accents.
 
 * **Color Palette:**
