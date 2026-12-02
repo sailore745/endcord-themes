@@ -10,15 +10,15 @@ A collection of custom themes created by **connor.241** for **Endcord Mobile** (
 A rich dark espresso and burnished golden theme with warm champagne text and custom voice/video icon accents.
 
 * **Color Palette:**
-  * ![#1a1510](https://placehold.co) `#1a1510` — Deep Espresso (Primary Background)
-  * ![#241d15](https://placehold.co) `#241d15` — Roasted Cocoa (Secondary Background)
-  * ![#d4af37](https://placehold.co) `#d4af37` — Burnished Gold (Primary Accent)
-  * ![#f4c430](https://placehold.co) `#f4c430` — Champagne Gold (Highlights & Links)
-  * ![#f2e6cf](https://placehold.co) `#f2e6cf` — Warm Cream (Primary Text)
+  * ![#1a1510] `#1a1510` — Deep Espresso (Primary Background)
+  * ![#241d15] `#241d15` — Roasted Cocoa (Secondary Background)
+  * ![#d4af37] `#d4af37` — Burnished Gold (Primary Accent)
+  * ![#f4c430] `#f4c430` — Champagne Gold (Highlights & Links)
+  * ![#f2e6cf] `#f2e6cf` — Warm Cream (Primary Text)
 
 * **Direct Theme URL (Copy & Paste into Endcord):**
   ```text
-  https://githubusercontent.com
+  https://raw.githubusercontent.com/sailore745/endcord-themes/refs/heads/main/themes/darkish-golden-v1.json
   ```
 
 ---
