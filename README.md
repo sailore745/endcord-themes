@@ -1,20 +1,20 @@
-# ✨ Endcord Mobile Themes
+#  Endcord Mobile Themes
 
 A collection of custom themes created by **connor.241** for **Endcord Mobile** (compatible with Revenge, Bunny, and Vendetta).
 
 ---
 
-## 🎨 Themes
+##  Themes
 
 ### 1. Darkish Golden v1
 A rich dark espresso and burnished golden theme with warm champagne text and custom voice/video icon accents.
 
 * **Color Palette:**
-  * ![#1a1510] `#1a1510` — Deep Espresso (Primary Background)
-  * ![#241d15] `#241d15` — Roasted Cocoa (Secondary Background)
-  * ![#d4af37] `#d4af37` — Burnished Gold (Primary Accent)
-  * ![#f4c430] `#f4c430` — Champagne Gold (Highlights & Links)
-  * ![#f2e6cf] `#f2e6cf` — Warm Cream (Primary Text)
+  * [#1a1510] `#1a1510` — Deep Espresso (Primary Background)
+  * [#241d15] `#241d15` — Roasted Cocoa (Secondary Background)
+  * [#d4af37] `#d4af37` — Burnished Gold (Primary Accent)
+  * [#f4c430] `#f4c430` — Champagne Gold (Highlights & Links)
+  * [#f2e6cf] `#f2e6cf` — Warm Cream (Primary Text)
 
 * **Direct Theme URL (Copy & Paste into Endcord):**
   ```text
@@ -23,7 +23,7 @@ A rich dark espresso and burnished golden theme with warm champagne text and cus
 
 ---
 
-## 📲 How to Install
+##  How to Install
 
 1. Copy the **Direct Theme URL** for the theme you want above.
 2. Open **Endcord Mobile** and go to **Settings** (bottom-right avatar → top-right gear icon).
@@ -36,6 +36,6 @@ A rich dark espresso and burnished golden theme with warm champagne text and cus
 
 ---
 
-## 🛠️ Credits & Author
+##  Credits & Author
 * **Author:** `connor.241`
 * **Icon Pack:** `rosiecord-plumpy`
